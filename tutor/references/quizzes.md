@@ -17,7 +17,7 @@ These come from quizzes that frustrated a real student until they were added:
 ## Good questions
 
 - One per key idea in the material, mixing multiple choice and short numeric answers.
-- **Numbers that aren't guessable** (same idea as review questions in SKILL.md): a weighted average with weights 0.5 and 0.5 can be guessed; 0.6 and 0.2 can't.
+- **Numbers that aren't guessable** (same idea as practice questions in SKILL.md): a weighted average with weights 0.5 and 0.5 can be guessed; 0.6 and 0.2 can't.
 - Wrong options in multiple choice should be the mistakes students actually make.
 - Accept reasonable number formats (".6" and "0.6", a typed minus sign).
 
